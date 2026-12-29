@@ -14,6 +14,9 @@ To see a whole job from start to finish, read how it [recovers songs from a reti
 
 We're also working on turning what a dig finds into full conversions. That isn't ready to show yet.
 
+## Got a dead format?
+If you still have the program that made it, keep it. Two saves that differ by one small change, such as an empty project and the same project with one track, can tell you more than a hundred finished files.
+
 ## Dig something up for fun
 **[QUARREL](https://derp-project.github.io/QUARREL/)** is Core War, played by mail\*. A 1984 game about programs that fight each other in memory, in a language whose last standard was never ratified, working again in your browser. Write a warrior, send it in as a GitHub issue, and GitHub Actions referees. [Source and rules](https://github.com/derp-project/QUARREL).
 
