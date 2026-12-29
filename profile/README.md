@@ -19,7 +19,10 @@ We're also working on turning what a dig finds into full conversions. That isn't
 #### Got a dead format?
 If you still have the program that made it, keep it. Two saves that differ by one small change, such as an empty project and the same project with one track, can tell you more than a hundred finished files. More to come.
 
-### Dig something up for fun
+### From the tool shed
+**[colab-jobs](https://github.com/derp-project/colab-jobs)** runs batch jobs on Google Colab GPUs from a laptop, stops the session when the job ends, and keeps a record of what each one cost.
+
+### Just for fun!
 **[QUARREL](https://derp-project.github.io/QUARREL/)** is Core War, played by mail\*. A 1984 game about programs that fight each other in memory, in a language whose last standard was never ratified, working in your browser<sup>1</sup>, serverless<sup>2</sup>, with full competitive arena<sup>3</sup>. 
 
 [1] You don't *have* to use a browser.  
@@ -28,5 +31,3 @@ If you still have the program that made it, keep it. Two saves that differ by on
 
 [Source and rules and full explanations for all the asterisks](https://github.com/derp-project/QUARREL).
 
-### From the tool shed
-**[colab-jobs](https://github.com/derp-project/colab-jobs)** runs batch jobs on Google Colab GPUs from a laptop, stops the session when the job ends, and keeps a record of what each one cost.
